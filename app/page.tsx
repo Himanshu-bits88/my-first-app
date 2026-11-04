@@ -43,7 +43,17 @@ export default function Home() {
         <div className="text-center md:text-left">
           <h1 className="text-4xl md:text-5xl font-bold">Hi, I am Himanshu Kumar</h1>
           <h2 className="text-3xl md:text-4xl font-bold mt-4">I am a <span className="text-purple-400">{displayText}</span><span className="animate-pulse">|</span></h2>
-          <p className="text-gray-300 mt-6 max-w-2xl text-[15px] leading-relaxed border-l-2 border-purple-500 pl-4">BCA Final Year Student (2024-2027) @ BRABU | MERN Stack Developer (React, Next.js) | Looking for new opportunities | Muzaffarpur, Bihar | Passionate about building web applications|Skills-C-programming, Java, HTML,c++,SQL,github,website build with Html,next.js|languages: English, Hindi {isLoggedIn && `| Logged: ${currentUser?.email}`}</p>
+          <p className="text-gray-300 mt-6 max-w-2xl text-[15px] leading-relaxed border-l-2 border-purple-500 pl-4">
+                           Bio:-
+          I don't just build websites. I build digital identities that the world remembers.
+          I am Himanshu Kumar from Muzaffarpur, Bihar. I come from a simple family, but my vision was never simple. While most people see technology as a tool, I see it as a power to change lives, grow businesses, and create opportunities.
+          My journey started with a single question - "If a small shop in Muzaffarpur can go on Google, why can't it reach the whole world?" That question became my mission.
+          Today, I am pursuing BCA and building high-quality, fast, and result-oriented websites. My focus is 100% clear: Your website should not just look beautiful, it should bring you customers, trust, and growth.
+          Why People Trust Me? Because for me, your project is not just a project. It is your dream. And I work on your dream like it's my own. 100% honesty, 100% quality, and 100% on-time delivery - this is my promise.
+          If you have a dream, I will give it a digital address.
+           languages: English, Hindi
+          Let's Build Something Great Together.
+           Himanshu Kumar | Founder, Digital Creator.  {isLoggedIn && `| Logged: ${currentUser?.email}`}</p>
           {isLoggedIn && <button onClick={()=>{localStorage.removeItem("hk_current_user"); setIsLoggedIn(false); setCurrentUser(null)}} className="mt-3 text-xs bg-red-600 px-3 py-1 rounded">Logout</button>}
         </div>
         <img src="/himansu.jpeg" alt="Himanshu" className="w-50 h-50 rounded-full object-cover border-2 border-blue-600" />
