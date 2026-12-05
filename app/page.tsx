@@ -47,7 +47,7 @@ export default function Home() {
           Bio:-  I am Himanshu Kumar from Muzaffarpur, Bihar | Founder, Digital Creator.I come from a simple family with a big vision - I don't just build websites, I build digital identities that bring you customers, trust & growth. Pursuing BCA | Languages: English, Hindi. Your dream is my promise: 100% Honesty, Quality & On-time. Let's Build Something Great Together.  {isLoggedIn && `| Logged: ${currentUser?.email}`}</p>
           {isLoggedIn && <button onClick={()=>{localStorage.removeItem("hk_current_user"); setIsLoggedIn(false); setCurrentUser(null)}} className="mt-3 text-xs bg-red-600 px-3 py-1 rounded">Logout</button>}
         </div>
-        <img src="/himansu.jpeg" alt="Himanshu" className="w-50 h-50 rounded-full object-cover border-2 border-blue-600" />
+        <img src="/himanshu.jpeg" alt="Himanshu" className="w-50 h-50 rounded-full object-cover border-2 border-blue-600" />
       </div>
 
       <div className="bg-[#0a193f] rounded-t-[40px] p-6 md:p-10">
